@@ -1,3 +1,7 @@
+
+```python
+kept = [value for value in samples if value is not None]
+```
 ## Hi there 👋
 
 <!--
